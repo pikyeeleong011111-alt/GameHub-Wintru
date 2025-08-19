@@ -47,7 +47,7 @@ export function FeaturedCarousel({ games }: FeaturedCarouselProps) {
                       {game.description}
                     </p>
                     <Button asChild size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90">
-                      <Link href={`/games/${game.id}`}>Learn More</Link>
+                      <Link href={`/games/${game.id}`}>Download Wintru</Link>
                     </Button>
                   </div>
                 </CardContent>
