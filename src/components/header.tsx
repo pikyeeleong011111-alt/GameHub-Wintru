@@ -1,11 +1,8 @@
 'use client';
 
-import { Gamepad2, Search } from 'lucide-react';
+import { Gamepad2 } from 'lucide-react';
 import Link from 'next/link';
 import { useRouter, useSearchParams } from 'next/navigation';
-import { Button } from './ui/button';
-import { Input } from './ui/input';
-import { cn } from '@/lib/utils';
 import { FormEvent } from 'react';
 
 export function Header() {
@@ -37,15 +34,6 @@ export function Header() {
           </nav>
         </div>
         <div className="flex flex-1 items-center justify-end space-x-2">
-          <form onSubmit={handleSearch} className="relative w-full max-w-sm">
-            <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
-            <Input
-              name="search"
-              defaultValue={searchParams.get('q') || ''}
-              placeholder="Search for games..."
-              className="pl-9"
-            />
-          </form>
         </div>
       </div>
     </header>
