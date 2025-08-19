@@ -7,7 +7,7 @@ export function Footer() {
         <div className="flex items-center gap-2">
           <Gamepad2 className="h-6 w-6 text-primary" />
           <p className="text-sm text-muted-foreground">
-            &copy; {new Date().getFullYear()} GameHub Wintru. All rights reserved.
+            &copy; {new Date().getFullYear()} Wintru PNG. All rights reserved.
           </p>
         </div>
       </div>

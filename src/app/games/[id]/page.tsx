@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     };
   }
   return {
-    title: `${game.title} | GameHub Wintru`,
+    title: `${game.title} | Wintru PNG`,
     description: game.description,
   };
 }

@@ -6,7 +6,7 @@ import { Footer } from '@/components/footer';
 import { Toaster } from "@/components/ui/toaster"
 
 export const metadata: Metadata = {
-  title: 'GameHub Wintru',
+  title: 'Wintru PNG',
   description: 'Your ultimate destination for gaming.',
 };
 
