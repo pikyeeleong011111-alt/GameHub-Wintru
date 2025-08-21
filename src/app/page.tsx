@@ -33,7 +33,7 @@ export default function Home() {
         <Image src="https://placehold.co/1920x1080.png" alt="VPOWER Platform" fill className="object-cover" data-ai-hint="abstract technology" />
         <div className="relative z-20 container mx-auto px-4 py-8">
           <h1 className="font-headline text-5xl md:text-7xl font-bold tracking-tighter drop-shadow-2xl">
-            Powering the Next Generation of Gaming
+            Vpower777 Online Casino in Papua New Guinea | Best PNG Slots & Free Spins
           </h1>
           <p className="mt-4 text-lg md:text-xl max-w-3xl mx-auto text-white/90 drop-shadow-xl">
             VPOWER provides the cutting-edge technology and tools that game developers need to create and scale world-class games.
