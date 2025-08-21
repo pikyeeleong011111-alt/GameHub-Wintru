@@ -6,8 +6,8 @@ import { Footer } from '@/components/footer';
 import { Toaster } from "@/components/ui/toaster"
 
 export const metadata: Metadata = {
-  title: 'Wintru PNG',
-  description: 'Your ultimate destination for gaming.',
+  title: 'VPOWER | The Future of Gaming',
+  description: 'VPOWER is the ultimate platform for game developers and players.',
 };
 
 export default function RootLayout({
