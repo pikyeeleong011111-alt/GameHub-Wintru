@@ -36,7 +36,7 @@ export default function Home() {
             Vpower777 Online Casino in Papua New Guinea | Best PNG Slots & Free Spins
           </h1>
           <p className="mt-4 text-lg md:text-xl max-w-3xl mx-auto text-white/90 drop-shadow-xl">
-            VPOWER provides the cutting-edge technology and tools that game developers need to create and scale world-class games.
+            Discover Vpower777 Online Casino in Papua New Guinea. Best PNG slots, free spins, secure deposits, and mobile-friendly gaming for local players.
           </p>
           <div className="mt-8 flex justify-center gap-4">
             <Button size="lg" asChild className="bg-primary text-primary-foreground hover:bg-primary/90">
