@@ -1,7 +1,7 @@
 import { GameCard } from "@/components/game-card";
 import { Button } from "@/components/ui/button";
 import { GAMES } from "@/lib/data";
-import { ArrowRight, Cpu, Gamepad2, Blocks } from "lucide-react";
+import { ArrowRight, Cpu, Gamepad2, Blocks, CheckCircle } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 
@@ -26,6 +26,24 @@ export default function Home() {
     }
   ];
 
+  const featuredGamesDetails = [
+    "Slot Games: From classic reels to modern video slots with incredible graphics and bonus features.",
+    "Fishing Games: A favorite among Papua players, combining fun, skill, and opportunities to win big.",
+    "Table Games: Blackjack, Roulette, Baccarat, and more for those who love the strategy of casino classics.",
+    "Arcade & Specialty Games: Unique titles that bring a fresh and casual style of entertainment.",
+    "Live Dealer Games: Experience the thrill of a real casino with professional dealers in real time.",
+    "Esports Games: Connect with the fast-growing world of esports, where competition and community meet.",
+    "Sports Games: From football to basketball, enjoy betting and interactive sports entertainment."
+  ];
+
+  const whyPlayersLoveVpower = [
+    "Localized Experience: Exclusive promotions and rewards tailored for Papua users.",
+    "Cross-Platform Play: Smooth performance on PC, iOS, and Android devices.",
+    "Security First: Advanced encryption and reliable systems keep every transaction safe.",
+    "Fair Play: Transparent algorithms ensure fairness and trust in every spin and every game.",
+    "Community & Support: 24/7 multilingual support and a growing community of Papua players."
+  ];
+
   return (
     <div className="flex flex-col">
       <section className="relative h-[60vh] md:h-[80vh] flex items-center justify-center text-center text-white">
@@ -33,10 +51,10 @@ export default function Home() {
         <Image src="https://placehold.co/1920x1080.png" alt="VPOWER Platform" fill className="object-cover" data-ai-hint="abstract technology" />
         <div className="relative z-20 container mx-auto px-4 py-8">
           <h1 className="font-headline text-5xl md:text-7xl font-bold tracking-tighter drop-shadow-2xl">
-            Vpower777 Online Casino in Papua New Guinea | Best PNG Slots & Free Spins
+            Powering the Next Generation of Gaming
           </h1>
           <p className="mt-4 text-lg md:text-xl max-w-3xl mx-auto text-white/90 drop-shadow-xl">
-            Discover Vpower777 Online Casino in Papua New Guinea. Best PNG slots, free spins, secure deposits, and mobile-friendly gaming for local players.
+            VPOWER provides the cutting-edge technology and tools that game developers need to create and scale world-class games.
           </p>
           <div className="mt-8 flex justify-center gap-4">
             <Button size="lg" asChild className="bg-primary text-primary-foreground hover:bg-primary/90">
@@ -69,13 +87,66 @@ export default function Home() {
 
       <section className="py-16 md:py-24">
         <div className="container mx-auto px-4">
-          <div className="flex justify-between items-center mb-8">
+          <div className="flex justify-between items-center mb-4">
             <h2 className="font-headline text-4xl font-bold">Featured Games on VPOWER</h2>
             <Button asChild variant="ghost">
               <Link href="/games">
                 Explore All <ArrowRight className="ml-2 h-4 w-4" />
               </Link>
             </Button>
+          </div>
+          <div className="max-w-4xl mx-auto text-muted-foreground space-y-8 mb-12">
+            <p>
+              The Featured Games on VPOWER showcase the very best of what our platform has to offer. For players in Papua, this is the perfect place to discover the most popular, exciting, and rewarding games available today. At VPOWER, we are committed to providing not only a wide selection of games but also a safe, fair, and enjoyable environment that makes every moment entertaining.
+            </p>
+            <p>
+              Our featured section highlights titles that have been carefully chosen based on player feedback, popularity, and overall quality. Whether you are new to gaming or an experienced player, the Featured Games on VPOWER give you direct access to the titles that deliver the most fun and the biggest rewards.
+            </p>
+
+            <div>
+              <h3 className="font-headline text-2xl font-bold mb-4 text-foreground">🎮 A Variety of Featured Games</h3>
+              <p className="mb-4">On VPOWER, players in Papua can enjoy a diverse range of featured games:</p>
+              <div className="space-y-2">
+                {featuredGamesDetails.map((item, index) => (
+                  <div key={index} className="flex items-start gap-3">
+                    <CheckCircle className="h-5 w-5 text-primary mt-1 shrink-0" />
+                    <p>{item}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+             <div>
+                <h3 className="font-headline text-2xl font-bold mb-4 text-foreground">🌟 Why Papua Players Love VPOWER Featured Games</h3>
+                <div className="space-y-2">
+                    {whyPlayersLoveVpower.map((item, index) => (
+                        <div key={index} className="flex items-start gap-3">
+                            <CheckCircle className="h-5 w-5 text-primary mt-1 shrink-0" />
+                            <p>{item}</p>
+                        </div>
+                    ))}
+                </div>
+            </div>
+
+            <div>
+              <h3 className="font-headline text-2xl font-bold mb-4 text-foreground">🚀 Always Updated with New Titles</h3>
+              <p>
+              One of the things that makes the Featured Games on VPOWER so exciting is that the list is always updated. Our developers constantly add new games, improve existing ones, and introduce seasonal events to keep the platform fresh and dynamic. Papua players never have to worry about running out of choices—there is always something new to explore.
+              </p>
+            </div>
+
+            <div>
+                <h3 className="font-headline text-2xl font-bold mb-4 text-foreground">✅ Trusted by Papua Players</h3>
+                <p>
+                The Featured Games on VPOWER are more than just entertainment—they are a trusted selection of games that represent our commitment to quality, security, and fairness. Thousands of players in Papua choose VPOWER every day because they know that the platform is designed for them, with reliability and fun at its core.
+                </p>
+            </div>
+
+            <div className="text-center bg-primary/10 p-6 rounded-lg">
+                <p className="text-lg font-semibold text-foreground">
+                ✨ With the Featured Games on VPOWER, you are not just playing—you are joining a global community of gamers while enjoying a platform built with Papua players in mind. From slots and fishing to live dealers, esports, and sports betting, the VPOWER featured section is your gateway to endless entertainment, big rewards, and unforgettable experiences.
+                </p>
+            </div>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {featuredGames.map((game) => (
