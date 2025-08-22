@@ -137,7 +137,7 @@ export default function Home() {
     <div className="flex flex-col">
       <section className="relative h-[60vh] md:h-[80vh] flex items-center justify-center text-center text-white">
         <div className="absolute inset-0 bg-black/60 z-10" />
-        <Image src="https://placehold.co/1920x1080.png" alt="VPOWER Platform" fill className="object-cover" data-ai-hint="abstract technology" />
+        <Image src="https://res.cloudinary.com/ddoewyjwc/image/upload/v1755681300/raw_zfy6qo.png" alt="VPOWER Platform" fill className="object-cover" data-ai-hint="abstract technology" />
         <div className="relative z-20 container mx-auto px-4 py-8">
           <h1 className="font-headline text-5xl md:text-7xl font-bold tracking-tighter drop-shadow-2xl">
           Vpower777 Online Casino in Papua New Guinea | Best PNG Slots & Free Spins
