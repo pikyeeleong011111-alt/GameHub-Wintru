@@ -9,27 +9,9 @@ import {
 } from '@/components/ui/carousel';
 import { GAMES, GENRE_ICONS } from '@/lib/data';
 import { Star, Calendar, Code } from 'lucide-react';
-import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-
-type Props = {
-  params: { id: string };
-};
-
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const game = GAMES.find((g) => g.id === params.id);
-  if (!game) {
-    return {
-      title: 'Game Not Found',
-    };
-  }
-  return {
-    title: `${game.title} | Wintru PNG`,
-    description: game.description,
-  };
-}
 
 export default function GameDetailPage({ params }: { params: { id: string } }) {
   const game = GAMES.find((g) => g.id === params.id);

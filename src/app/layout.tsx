@@ -6,8 +6,9 @@ import { Footer } from '@/components/footer';
 import { Toaster } from "@/components/ui/toaster"
 
 export const metadata: Metadata = {
-  title: 'VPOWER | The Future of Gaming',
-  description: 'VPOWER is the ultimate platform for game developers and players.',
+  title: '888King Slot PNG Download Free – Transparent Background Logo',
+  description: 'Download Free 888King Slot PNG with transparent background. High-quality casino game logo image, easy to use for design, gaming, and branding.',
+  keywords: '888king app,888king apk,888king online,888 king slot,888king login,888king slot png',
 };
 
 export default function RootLayout({
