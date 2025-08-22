@@ -4,6 +4,12 @@ import { GAMES } from "@/lib/data";
 import { ArrowRight, Cpu, Gamepad2, Blocks, CheckCircle } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion"
 
 export default function Home() {
   const featuredGames = GAMES.slice(0, 4);
@@ -23,6 +29,89 @@ export default function Home() {
       icon: <Blocks className="h-10 w-10 text-primary" />,
       title: "Developer Tools",
       description: "A comprehensive suite of tools for analytics, live ops, and player engagement to help your game succeed."
+    }
+  ];
+
+  const faqItems = [
+    {
+      question: "What is VPOWER?",
+      answer: "VPOWER is a trusted online gaming and entertainment platform offering a wide range of games including slots, fishing, table games, live dealer games, esports, and sports betting."
+    },
+    {
+      question: "How long has VPOWER been in operation?",
+      answer: "VPOWER has been serving players worldwide for several years, building a strong reputation for innovation, security, and player satisfaction."
+    },
+    {
+      question: "Does VPOWER have international partnerships?",
+      answer: "Yes. VPOWER has partnerships and collaborations with multiple countries, making it a truly global platform while also focusing on local markets like Papua."
+    },
+    {
+      question: "Is VPOWER available in Papua?",
+      answer: "Yes. VPOWER is officially available for players in Papua, offering localized services, promotions, and customer support."
+    },
+    {
+      question: "What makes VPOWER popular in Papua?",
+      answer: "Papua players enjoy VPOWER because of its wide variety of games, secure systems, local-friendly promotions, and fast deposit/withdrawal options."
+    },
+    {
+      question: "Does VPOWER support multiple countries?",
+      answer: "Yes. VPOWER is a global platform trusted in different countries across Asia and beyond."
+    },
+    {
+      question: "How secure is VPOWER?",
+      answer: "VPOWER uses advanced encryption technology and fair-play systems to ensure the safety of personal data, transactions, and game results."
+    },
+    {
+      question: "What types of games are featured on VPOWER?",
+      answer: "VPOWER offers slot games, fishing games, table games, arcade, live dealer games, esports, and sports betting."
+    },
+    {
+      question: "Does VPOWER provide customer support?",
+      answer: "Yes. VPOWER provides 24/7 customer support with professional and friendly service."
+    },
+    {
+      question: "Is VPOWER customer service good?",
+      answer: "Players consistently praise VPOWER’s customer service for being responsive, helpful, and available around the clock."
+    },
+    {
+      question: "Can Papua players deposit and withdraw easily?",
+      answer: "Yes. VPOWER supports fast and secure transactions with methods suitable for Papua users."
+    },
+    {
+      question: "Is VPOWER a licensed platform?",
+      answer: "Yes. VPOWER operates under proper licensing and adheres to strict regulations to ensure fairness and transparency."
+    },
+    {
+      question: "Does VPOWER have a history in Papua?",
+      answer: "Yes. VPOWER has been active in Papua for years, creating a strong and trusted community of local players."
+    },
+    {
+      question: "Does VPOWER offer promotions for Papua players?",
+      answer: "Yes. There are exclusive bonuses and seasonal promotions designed specifically for Papua players."
+    },
+    {
+      question: "Can I play VPOWER games on mobile?",
+      answer: "Yes. VPOWER is available on PC, iOS, and Android, ensuring a smooth cross-platform gaming experience."
+    },
+    {
+      question: "What makes VPOWER different from other platforms?",
+      answer: "VPOWER stands out because of its global partnerships, localized services, secure systems, and wide range of games."
+    },
+    {
+      question: "Does VPOWER promote responsible gaming?",
+      answer: "Yes. VPOWER is committed to responsible gaming practices, ensuring players can enjoy entertainment in a safe and healthy way."
+    },
+    {
+      question: "Are VPOWER games fair?",
+      answer: "Yes. All games on VPOWER are built with transparent algorithms and undergo strict testing to guarantee fair play."
+    },
+    {
+      question: "How often does VPOWER update its games?",
+      answer: "VPOWER regularly updates its library with new games and features to keep the experience fresh and exciting."
+    },
+    {
+      question: "Why should Papua players trust VPOWER?",
+      answer: "Because VPOWER combines years of history, global recognition, secure technology, and localized care, making it one of the most reliable platforms in Papua."
     }
   ];
 
@@ -51,10 +140,10 @@ export default function Home() {
         <Image src="https://placehold.co/1920x1080.png" alt="VPOWER Platform" fill className="object-cover" data-ai-hint="abstract technology" />
         <div className="relative z-20 container mx-auto px-4 py-8">
           <h1 className="font-headline text-5xl md:text-7xl font-bold tracking-tighter drop-shadow-2xl">
-            Powering the Next Generation of Gaming
+          Vpower777 Online Casino in Papua New Guinea | Best PNG Slots & Free Spins
           </h1>
           <p className="mt-4 text-lg md:text-xl max-w-3xl mx-auto text-white/90 drop-shadow-xl">
-            VPOWER provides the cutting-edge technology and tools that game developers need to create and scale world-class games.
+          Discover Vpower777 Online Casino in Papua New Guinea. Best PNG slots, free spins, secure deposits, and mobile-friendly gaming for local players.
           </p>
           <div className="mt-8 flex justify-center gap-4">
             <Button size="lg" asChild className="bg-primary text-primary-foreground hover:bg-primary/90">
@@ -152,6 +241,28 @@ export default function Home() {
             {featuredGames.map((game) => (
               <GameCard key={game.id} game={game} />
             ))}
+          </div>
+        </div>
+      </section>
+      <section className="py-16 md:py-24 bg-secondary">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-12">
+            <h2 className="font-headline text-4xl font-bold">Frequently Asked Questions</h2>
+            <p className="mt-2 text-lg text-muted-foreground">
+              Find answers to common questions about VPOWER.
+            </p>
+          </div>
+          <div className="max-w-3xl mx-auto">
+            <Accordion type="single" collapsible className="w-full">
+              {faqItems.map((item, index) => (
+                <AccordionItem key={index} value={`item-${index}`}>
+                  <AccordionTrigger>{item.question}</AccordionTrigger>
+                  <AccordionContent>
+                    {item.answer}
+                  </AccordionContent>
+                </AccordionItem>
+              ))}
+            </Accordion>
           </div>
         </div>
       </section>
