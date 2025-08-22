@@ -35,7 +35,7 @@ export const GAMES: Game[] = [
     releaseDate: '2023-10-26',
     developer: 'Galaxy Interactive',
     coverImage: 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755833452/raw_ffeor4.png',
-    galleryImages: ['https://res.cloudinary.com/ddoewyjwc/image/upload/v1755835692/VPower-1_resized-768x432.png_vze4gk.webp', 'https://placehold.co/1920x1080.png', 'https://placehold.co/1920x1080.png'],
+    galleryImages: ['https://res.cloudinary.com/ddoewyjwc/image/upload/v1755835692/VPower-1_resized-768x432.png_vze4gk.webp', 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755836249/Vpower777_3_j9coct.webp', 'https://placehold.co/1920x1080.png'],
     featured: true,
   },
   {
