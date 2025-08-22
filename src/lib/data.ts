@@ -60,7 +60,7 @@ export const GAMES: Game[] = [
     rating: 4.9,
     releaseDate: '2024-01-20',
     developer: 'Temporal Mechanics',
-    coverImage: 'https://placehold.co/600x800.png',
+    coverImage: 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755833704/raw_pxdyjm.png',
     galleryImages: ['https://placehold.co/1920x1080.png', 'https://placehold.co/1920x1080.png', 'https://placehold.co/1920x1080.png'],
     featured: true,
   },
