@@ -73,7 +73,7 @@ export const GAMES: Game[] = [
     rating: 4.6,
     releaseDate: '2022-11-08',
     developer: 'Conquest Creations',
-    coverImage: 'https://placehold.co/600x800.png',
+    coverImage: 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755833833/raw_jjt8wv.png',
     galleryImages: ['https://placehold.co/1920x1080.png', 'https://placehold.co/1920x1080.png', 'https://placehold.co/1920x1080.png'],
   },
   {
