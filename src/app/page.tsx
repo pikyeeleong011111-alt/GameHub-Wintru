@@ -147,10 +147,7 @@ export default function Home() {
           </p>
           <div className="mt-8 flex justify-center gap-4">
             <Button size="lg" asChild className="bg-primary text-primary-foreground hover:bg-primary/90">
-              <Link href="#">Get Started</Link>
-            </Button>
-            <Button size="lg" variant="secondary" asChild>
-              <Link href="#">Learn More</Link>
+              <Link href="#">Download VPOWER</Link>
             </Button>
           </div>
         </div>
