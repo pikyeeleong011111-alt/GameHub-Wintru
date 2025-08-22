@@ -53,13 +53,21 @@ export function Header() {
         <div className="flex flex-1 items-center justify-end space-x-2">
           {/* Desktop Buttons */}
           <div className="hidden md:flex items-center space-x-2">
-            <Button variant="ghost">Log In</Button>
-            <Button>Sign Up</Button>
+            <Button variant="ghost" asChild>
+              <Link href="https://heylink.me/truspin" target="_blank">Log In</Link>
+            </Button>
+            <Button asChild>
+              <Link href="https://heylink.me/truspin" target="_blank">Sign Up</Link>
+            </Button>
           </div>
           {/* Mobile Buttons and Menu */}
           <div className="flex items-center space-x-2 md:hidden">
-            <Button variant="ghost">Log In</Button>
-            <Button>Sign Up</Button>
+            <Button variant="ghost" asChild>
+              <Link href="https://heylink.me/truspin" target="_blank">Log In</Link>
+            </Button>
+            <Button asChild>
+              <Link href="https://heylink.me/truspin" target="_blank">Sign Up</Link>
+            </Button>
             {isClient ? (
               <Sheet open={isOpen} onOpenChange={setIsOpen}>
                   <SheetTrigger asChild>
