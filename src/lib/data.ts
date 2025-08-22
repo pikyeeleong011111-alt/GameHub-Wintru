@@ -48,7 +48,7 @@ export const GAMES: Game[] = [
     releaseDate: '2023-05-15',
     developer: 'Neon Blade Studios',
     coverImage: 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755833565/raw_bht3nb.png',
-    galleryImages: ['https://placehold.co/1920x1080.png', 'https://placehold.co/1920x1080.png', 'https://placehold.co/1920x1080.png'],
+    galleryImages: ['https://res.cloudinary.com/ddoewyjwc/image/upload/v1755835692/VPower-1_resized-768x432.png_vze4gk.webp', 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755836249/Vpower777_3_j9coct.webp', 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755836489/vpower-1024x1024_dcayhh.jpg'],
     featured: true,
   },
   {
