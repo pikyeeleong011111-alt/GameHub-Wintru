@@ -56,7 +56,7 @@ export function Header() {
             <Button>Sign Up</Button>
           </div>
           <div className="md:hidden">
-            {isClient && (
+            {isClient ? (
               <Sheet open={isOpen} onOpenChange={setIsOpen}>
                   <SheetTrigger asChild>
                       <Button variant="outline" size="icon">
@@ -95,7 +95,7 @@ export function Header() {
                       </div>
                   </SheetContent>
               </Sheet>
-            )}
+            ) : null}
           </div>
         </div>
       </div>
