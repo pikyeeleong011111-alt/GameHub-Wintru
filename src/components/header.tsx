@@ -51,11 +51,15 @@ export function Header() {
           </nav>
         </div>
         <div className="flex flex-1 items-center justify-end space-x-2">
+          {/* Desktop Buttons */}
           <div className="hidden md:flex items-center space-x-2">
             <Button variant="ghost">Log In</Button>
             <Button>Sign Up</Button>
           </div>
-          <div className="md:hidden">
+          {/* Mobile Buttons and Menu */}
+          <div className="flex items-center space-x-2 md:hidden">
+            <Button variant="ghost">Log In</Button>
+            <Button>Sign Up</Button>
             {isClient ? (
               <Sheet open={isOpen} onOpenChange={setIsOpen}>
                   <SheetTrigger asChild>
@@ -88,10 +92,6 @@ export function Header() {
                               </Link>
                               ))}
                           </nav>
-                          <div className="mt-auto flex flex-col gap-2 pt-4">
-                              <Button variant="ghost" onClick={() => setIsOpen(false)}>Log In</Button>
-                              <Button onClick={() => setIsOpen(false)}>Sign Up</Button>
-                          </div>
                       </div>
                   </SheetContent>
               </Sheet>
