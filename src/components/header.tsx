@@ -1,3 +1,4 @@
+
 'use client';
 
 import Link from 'next/link';
@@ -6,6 +7,7 @@ import { usePathname } from 'next/navigation';
 import { cn } from '@/lib/utils';
 import { Gamepad2, Menu } from 'lucide-react';
 import { Sheet, SheetContent, SheetTrigger } from './ui/sheet';
+import * as SheetPrimitive from "@radix-ui/react-dialog"
 import React from 'react';
 
 const navLinks = [
@@ -23,7 +25,7 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container flex h-16 max-w-screen-2xl items-center">
-        <div className="mr-4 flex">
+        <div className="mr-4 flex items-center">
           <Link href="/" className="mr-6 flex items-center space-x-2">
             <span className="font-bold font-headline text-lg">VPOWER</span>
           </Link>
@@ -42,7 +44,12 @@ export function Header() {
             ))}
           </nav>
         </div>
-        <div className="flex flex-1 items-center justify-end space-x-2 md:hidden">
+        <div className="flex flex-1 items-center justify-end space-x-2">
+          <div className="hidden md:flex items-center space-x-2">
+            <Button variant="ghost">Log In</Button>
+            <Button>Sign Up</Button>
+          </div>
+          <div className="md:hidden">
             <Sheet open={isOpen} onOpenChange={setIsOpen}>
                 <SheetTrigger asChild>
                     <Button variant="outline" size="icon">
@@ -51,6 +58,10 @@ export function Header() {
                     </Button>
                 </SheetTrigger>
                 <SheetContent side="left">
+                    <SheetPrimitive.Title className="sr-only">Menu</SheetPrimitive.Title>
+                    <SheetPrimitive.Description className="sr-only">
+                        Site navigation
+                    </SheetPrimitive.Description>
                     <div className="flex flex-col gap-4 py-4">
                         <Link href="/" className="mb-4 flex items-center space-x-2" onClick={() => setIsOpen(false)}>
                             <span className="font-bold font-headline text-lg">VPOWER</span>
@@ -77,10 +88,7 @@ export function Header() {
                     </div>
                 </SheetContent>
             </Sheet>
-        </div>
-        <div className="hidden md:flex flex-1 items-center justify-end space-x-2">
-          <Button variant="ghost">Log In</Button>
-          <Button>Sign Up</Button>
+          </div>
         </div>
       </div>
     </header>
