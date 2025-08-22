@@ -47,7 +47,7 @@ export const GAMES: Game[] = [
     rating: 4.5,
     releaseDate: '2023-05-15',
     developer: 'Neon Blade Studios',
-    coverImage: 'https://placehold.co/600x800.png',
+    coverImage: 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755833565/raw_bht3nb.png',
     galleryImages: ['https://placehold.co/1920x1080.png', 'https://placehold.co/1920x1080.png', 'https://placehold.co/1920x1080.png'],
     featured: true,
   },
